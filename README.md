@@ -75,7 +75,7 @@ During the first four weeks, the focus is on building strong visual and intuitiv
 
 ## Motivation
 
-I believe strong research and technical work depends on a deep understanding of fundamentals. This repository reflects my intentional effort to build that understanding through direct implementation and visualization.
+I believe strong research & technical work depends on a deep understanding of fundamentals. This repository reflects my intentional effort to build that understanding through direct implementation and visualization.
 
 ---
 
