@@ -1,37 +1,48 @@
-# Mathematical Foundations
+# Digital Design and Computer Architecture
 
-> *"To understand computation without relying on black-box abstractions, one must first speak the formal language in which algorithms, state spaces, and physical systems are expressed."*
+> *"Software does not run on magic—it runs on voltage levels, combinational gates, clocked state elements, and deterministic datapaths."*
 
 ## Overview
 
-This directory forms **Track A of Tier 0 (The Bedrock)** in the `foundations-of-computation` curriculum. Rather than treating mathematics as passive notation or relying on high-level numerical libraries (`NumPy`, `SciPy`, `SymPy`), every theorem, transformation, and proof is implemented and visualized from scratch in **Python, C, and C++**.
+This directory forms **Track B of Tier 0 (The Bedrock)** in the `foundations-of-computation` curriculum, guided by Sarah L. Harris and David Money Harris's *Digital Design and Computer Architecture*.
 
-The objective is **conceptual clarity and geometric intuition**, bridging formal discrete structures directly to linear transformations, continuous optimization, and probabilistic reasoning.
+Where `Mathematical_Foundations` builds the formal analytical bedrock, this track constructs the **physical and architectural bedrock**—tracing computation from raw binary representations and CMOS transistors up to Hardware Description Languages (SystemVerilog/Verilog), assembly language, and a working processor microarchitecture.
 
 ---
 
-## Core Modules
+## Chapter-by-Chapter Roadmap
 
-| Directory | Domain | Core Topics & First-Principles Implementations |
+| Directory | Book Chapter | Core Concepts & Deliverables |
 | :--- | :--- | :--- |
-| `01_Discrete_Mathematics/` | Logic, Sets & Graphs | Propositional/predicate logic, truth-table evaluators, set operations, combinatorics, and graph traversals from scratch. |
-| `02_Linear_Algebra/` | Vector Spaces & Matrices | Vector/matrix primitives without BLAS/NumPy, Gaussian elimination, determinant solvers, eigenvalues/eigenvectors, and SVD visualizations. |
-| `03_Calculus_and_Optimization/` | Rates of Change & Gradients | Numerical differentiation, automatic differentiation (autograd engine from scratch), Taylor approximations, and gradient descent dynamics. |
-| `04_Probability_and_Information/` | Uncertainty & Entropy | Probability distributions, Bayes' theorem simulations, Monte Carlo sampling, Shannon entropy, and KL divergence. |
+| `01_From_Zero_to_One/` | Ch. 1: From Zero to One | Number systems, two's complement, logic gates, noise margins, and CMOS transistor-level switch models. |
+| `02_Combinational_Logic_Design/` | Ch. 2: Combinational Logic | Boolean algebra theorems, Karnaugh maps, multiplexers, decoders, propagation/contamination delay, and glitch analysis. |
+| `03_Sequential_Logic_Design/` | Ch. 3: Sequential Logic | SR/D latches, D flip-flops, Finite State Machines (Moore & Mealy), setup/hold timing constraints, and metastability. |
+| `04_Hardware_Description_Languages/` | Ch. 4: HDLs | Structural and behavioral SystemVerilog/Verilog, parameterized modules, and self-checking testbenches. |
+| `05_Digital_Building_Blocks/` | Ch. 5: Digital Building Blocks | Ripple-carry & carry-lookahead adders, ALUs, shifters, counters, register files, and SRAM/ROM arrays. |
+| `06_Architecture/` | Ch. 6: Architecture | Instruction Set Architecture (ISA), assembly programming, machine-code encoding, memory addressing, and calling conventions. |
+| `07_Microarchitecture/` | Ch. 7: Microarchitecture | Single-cycle, multi-cycle, and pipelined CPU implementations (datapath + control unit + hazard resolution). |
+| `08_Memory_and_IO_Systems/` | Ch. 8: Memory & I/O Systems | Cache hierarchies (direct-mapped, set-associative), virtual memory, page tables, and memory-mapped I/O. |
 
 ---
 
-## Engineering Conventions
+## Dual-Implementation Methodology
 
-1. **Zero Black-Box Solvers:** High-level math and ML libraries are prohibited inside core implementations. Standard libraries (`math.h`, `<cmath>`, Python `math`) and basic plotting tools (`matplotlib`) are permitted solely for scalar operations and visual verification.
-2. **Code + Proof Pairing:** Each module pairs runnable source code with concise Markdown derivations explaining *why* the algorithm works, its edge cases, and its computational complexity.
-3. **Reproducible Builds:** Compiled C/C++ implementations include a local `Makefile` for single-command builds and test verification.
+To eliminate abstraction dependency from both ends of the stack, major components are built in two complementary forms:
+
+1. **Software Gate & Datapath Models (`C` / `C++` / `Python`):**
+   Cycle-accurate emulators and gate-level simulators written from scratch to inspect register states, control signals, and instruction execution step by step.
+2. **Synthesizable HDL + Automated Testbenches (`SystemVerilog` / `Verilog`):**
+   Hardware modules verified via open-source simulation toolchains (`iverilog` / `verilator`) and inspected with waveform viewers (`gtkwave`).
 
 ---
 
-## Progress Tracker
+## Directory Structure per Chapter
 
-- [ ] **01 — Discrete Mathematics:** Logic evaluators, proof exercises, and graph primitives
-- [ ] **02 — Linear Algebra:** Matrix engine, linear systems, and geometric transformations
-- [ ] **03 — Calculus & Optimization:** Scalar/reverse-mode autograd and optimization trajectories
-- [ ] **04 — Probability & Information:** Stochastic simulations and information-theoretic measures
+Each chapter directory follows a uniform layout:
+
+```text
+0X_Chapter_Name/
+├── Makefile          # Build and simulation targets (`make sim`, `make clean`)
+├── src/              # Synthesizable HDL (.sv / .v) and C/Python reference models
+├── tb/               # Self-checking testbenches and test vectors
+└── notes.md          # Timing diagrams, truth tables, and architectural derivations
