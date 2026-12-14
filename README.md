@@ -8,7 +8,7 @@
 [![Lisp](https://img.shields.io/badge/Lisp-110CFC?logo=lisp&logoColor=white)](https://github.com/nikolaSherperd/foundations-of-computation)
 [![SystemVerilog](https://img.shields.io/badge/SystemVerilog-black?logo=github&logoColor=white)](https://github.com/nikolaSherperd/foundations-of-computation)
 
-The acquisition of deep technical mastery in the modern era suffers from a fundamental fragmentation. Traditional computer science curricula often divorce theory from practice, while bootcamp-style accelerated learning frequently produces "abstraction-dependent" developers — practitioners who can manipulate high-level APIs but lack the foundational reasoning to troubleshoot systems at the hardware and mathematical level.
+The acquisition of deep technical mastery in the modern era suffers from a fundamental fragmentation. Traditional computer science curricula often divorce theory from practice, while bootcamp-style accelerated learning frequently produces "abstraction-dependent" developers — practitioners who can manipulate high-level APIs but lack the foundational reasoning to troubleshoot systems at the hardware and mathematical level...
 
 This repository documents my effort to rebuild mathematical and computational foundations from first principles.
 
