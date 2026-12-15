@@ -43,7 +43,7 @@ Mathematics in this tier is treated as a practical tool for modeling reality. Th
 - **Discrete Mathematics**  
   The mathematics of digital structures.  
   Focus: Logic, set theory, combinatorics, graph theory, proof by induction.  
-  Resources: A Walk Through Combinatorics, MIT/Princeton lecture series.
+  Resources: A Walk Through Combinatorics, MIT/Princeton lecture series..
 
 ### Systems Programming: The C Language
 
