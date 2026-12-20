@@ -2,29 +2,36 @@
 
 ## Objective
 
-Describe the computational concept this project investigates.
+Explore how procedures, recursion, and higher-order functions provide reusable abstractions for expressing mathematical computation. The project builds a foundation for understanding computation as the composition of functions rather than a sequence of machine-level instructions.
 
 ## Concepts
 
-- Core concept 1
-- Core concept 2
-- Core concept 3
+- Procedure definition and application
+- Recursion and linear versus tree recursion
+- Higher-order procedures and function composition
+- Fixed points and iterative refinement
+- Procedure abstraction and information hiding
 
 ## Implementation
 
-Describe what will be built and how it will be implemented.
+Implement mathematical procedures in a functional style, beginning with basic functions and recursive processes. Develop a small collection of numerical approximations, including square root, fixed-point search, and numerical derivatives or integrals, then refactor repeated patterns into higher-order procedures.
+
+Use first-principles implementations without depending on external numerical libraries. Compare recursive and iterative definitions, analyze growth in time and space, and preserve clear separation between a procedure's contract and its implementation.
 
 ## Requirements
 
-- Explain the underlying theory.
-- Implement the core functionality.
-- Write tests.
+- Explain recursive and iterative process shapes.
+- Implement procedures as reusable abstractions.
+- Demonstrate at least one higher-order procedure.
+- Add a fixed-point or numerical approximation example.
+- Analyze time and space behavior for key procedures.
+- Write tests for boundary values and convergence.
 - Document design decisions and observations.
 
 ## Expected Outcome
 
-Describe what a successful implementation should demonstrate.
+A successful implementation will demonstrate that a small set of procedural primitives can express increasingly sophisticated mathematical computation. It should include readable implementations, reproducible tests, and explanations that distinguish an algorithm's mathematical idea from its execution strategy.
 
 ## References
 
-- Structure and Interpretation of Computer Programs (SICP)
+- [Structure and Interpretation of Computer Programs (SICP), Chapter 1: Building Abstractions with Procedures](https://sicp.sourceacademy.org/chapters/chap1.html)
