@@ -35,3 +35,8 @@ A successful implementation will demonstrate that a small set of procedural prim
 ## References
 
 - [Structure and Interpretation of Computer Programs (SICP), Chapter 1: Building Abstractions with Procedures](https://sicp.sourceacademy.org/chapters/chap1.html)
+
+## Example Code Implementation For Finding the Square Of a Number
+ 
+To square something (a number) we might say "To square a number, we multiply it by itself". This very metric applies for all polynomial forms, like volume, fourth multiple, and so on. This very metric applies for all polynomial forms( in the form; Integer exponents (repeated multiplication): For a positive integer $n$, $x^n$ multiplies $x$ by itself $n$ times) like
+volume, fourth multiple, and so on.
