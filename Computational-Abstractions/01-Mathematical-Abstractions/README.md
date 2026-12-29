@@ -2,7 +2,7 @@
 
 ## Objective
 
-Explore how procedures, recursion, and higher-order functions provide reusable abstractions for expressing mathematical computation. The project builds a foundation for understanding computation as the composition of functions rather than a sequence of machine-level instructions.
+Explore how procedures, recursion, and higher-order functions provide reusable abstractions for expressing mathematical computation. The project builds on a foundational substrate for understanding computation as the composition of functions rather than a sequence of machine-level instructions.
 
 ## Concepts
 
@@ -12,7 +12,7 @@ Explore how procedures, recursion, and higher-order functions provide reusable a
 - Fixed points and iterative refinement
 - Procedure abstraction and information hiding
 
-## Implementation
+## Implementationi
 
 Implement mathematical procedures in a functional style, beginning with basic functions and recursive processes. Develop a small collection of numerical approximations, including square root, fixed-point search, and numerical derivatives or integrals, then refactor repeated patterns into higher-order procedures.
 
