@@ -12,7 +12,7 @@ Explore how procedures, recursion, and higher-order functions provide reusable a
 - Fixed points and iterative refinement
 - Procedure abstraction and information hiding
 
-## Implementationi
+## Implementation
 
 Implement mathematical procedures in a functional style, beginning with basic functions and recursive processes. Develop a small collection of numerical approximations, including square root, fixed-point search, and numerical derivatives or integrals, then refactor repeated patterns into higher-order procedures.
 
